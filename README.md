@@ -2,12 +2,20 @@
 
 **Explore statistical arbitrage with cointegration, mean reversion and machine learning.**
 
-For quantitative finance learners and python developers.
+For quantitative finance learners and Python developers.
 
 ## How it works
 
-```text
-Synthetic market data → cointegration → pair ranking → backtest
+```mermaid
+flowchart TD
+    A[Synthetic price series] --> B[Cointegration test]
+    B --> C{Strategy}
+    C -->|Basic| D[Eligible pairs]
+    C -->|ML| E[Feature engineering and Random Forest ranking]
+    E --> D
+    D --> F[Spread and z-score signals]
+    F --> G[Backtest with costs]
+    G --> H[Metrics and charts]
 ```
 
 > Educational research; synthetic results do not establish live profitability.
@@ -83,8 +91,8 @@ For the ML-enhanced version, you already have all required dependencies!
 
 1. Clone or download the repository:
 ```bash
-git clone https://github.com/yourusername/pairs-trading.git
-cd pairs-trading
+git clone https://github.com/bivasb/pairs-trader.git
+cd pairs-trader
 ```
 
 2. Run the basic version:
