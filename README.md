@@ -1,4 +1,16 @@
-# Pairs Trading - Statistical Arbitrage Strategy with ML Enhancement
+# Pairs Trader
+
+**Explore statistical arbitrage with cointegration, mean reversion and machine learning.**
+
+For quantitative finance learners and python developers.
+
+## How it works
+
+```text
+Synthetic market data → cointegration → pair ranking → backtest
+```
+
+> Educational research; synthetic results do not establish live profitability.
 
 A comprehensive Python implementation of a pairs trading strategy enhanced with Machine Learning for quantitative finance education. This project demonstrates the integration of traditional statistical arbitrage with modern ML techniques using Random Forest for pair selection and ranking.
 
@@ -202,3 +214,7 @@ Feel free to submit issues, fork the repository, and create pull requests for an
 ## License
 
 This project is open source and available under the MIT License.
+
+---
+
+Explore more AI and engineering projects on [Bibhash Biswas's GitHub profile](https://github.com/bivasb).
